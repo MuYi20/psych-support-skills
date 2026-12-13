@@ -1,0 +1,17 @@
+{
+  "name": "stress-management",
+  "version": "1.0.0",
+  "description": "压力与睡眠：控制圈分类、即时稳定技术、保守版睡眠调整与恢复节律",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "stress",
+    "sleep",
+    "cbt-i",
+    "relaxation"
+  ]
+}

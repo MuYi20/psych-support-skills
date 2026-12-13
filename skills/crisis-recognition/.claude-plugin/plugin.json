@@ -1,0 +1,16 @@
+{
+  "name": "crisis-recognition",
+  "version": "1.0.0",
+  "description": "危机识别与即时稳定：结构化风险评估、限制手段、安全计划、转介",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "crisis",
+    "suicide-prevention",
+    "safety-planning"
+  ]
+}

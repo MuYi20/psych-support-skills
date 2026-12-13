@@ -1,0 +1,16 @@
+{
+  "name": "support-triage",
+  "version": "1.0.0",
+  "description": "心理支持开场与分诊：知情说明、四要素澄清、风险三问、路由决定",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "triage",
+    "intake",
+    "risk-screening"
+  ]
+}

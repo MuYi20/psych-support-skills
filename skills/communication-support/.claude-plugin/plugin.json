@@ -1,0 +1,16 @@
+{
+  "name": "communication-support",
+  "version": "1.0.0",
+  "description": "沟通与边界：三档可照说的脚本、预演与复盘；暴力环境切换安全优先",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "communication",
+    "boundaries",
+    "assertiveness"
+  ]
+}

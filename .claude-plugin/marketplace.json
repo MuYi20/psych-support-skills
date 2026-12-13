@@ -1,0 +1,118 @@
+{
+  "name": "psych-support-skills",
+  "version": "1.0.0",
+  "description": "心理支持技能包：分诊、情绪、认知、压力、沟通、行为改变、危机识别七个模块；提供单开关与独立技能两种形态",
+  "owner": {
+    "name": "psych-support-skills contributors",
+    "url": "https://github.com/MuYi20/psych-support-skills"
+  },
+  "plugins": [
+    {
+      "name": "behavior-change",
+      "source": "./skills/behavior-change",
+      "description": "行为激活与改变动机：处理矛盾心态、砍到极小第一步、预设滑坡预案",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "motivational-interviewing",
+        "behavioral-activation",
+        "habits"
+      ]
+    },
+    {
+      "name": "cognitive-restructuring",
+      "source": "./skills/cognitive-restructuring",
+      "description": "认知重构（CBT 简化版）：识别自动思维与认知扭曲，检验证据并设计行为实验",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "cbt",
+        "thought-record",
+        "rumination"
+      ]
+    },
+    {
+      "name": "communication-support",
+      "source": "./skills/communication-support",
+      "description": "沟通与边界：三档可照说的脚本、预演与复盘；暴力环境切换安全优先",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "communication",
+        "boundaries",
+        "assertiveness"
+      ]
+    },
+    {
+      "name": "crisis-recognition",
+      "source": "./skills/crisis-recognition",
+      "description": "危机识别与即时稳定：结构化风险评估、限制手段、安全计划、转介",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "crisis",
+        "suicide-prevention",
+        "safety-planning"
+      ]
+    },
+    {
+      "name": "emotion-mapping",
+      "source": "./skills/emotion-mapping",
+      "description": "情绪梳理：把\"说不清的难受\"拆成情绪、强度、来源与需求",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "emotion",
+        "affect-labeling",
+        "journaling"
+      ]
+    },
+    {
+      "name": "psych-support",
+      "source": "./skills/psych-support",
+      "description": "心理支持单开关技能：内部路由到分诊、情绪、认知、压力、沟通、改变、危机七个模块",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "psychology",
+        "cbt",
+        "crisis",
+        "triage",
+        "zh-CN"
+      ]
+    },
+    {
+      "name": "stress-management",
+      "source": "./skills/stress-management",
+      "description": "压力与睡眠：控制圈分类、即时稳定技术、保守版睡眠调整与恢复节律",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "stress",
+        "sleep",
+        "cbt-i",
+        "relaxation"
+      ]
+    },
+    {
+      "name": "support-triage",
+      "source": "./skills/support-triage",
+      "description": "心理支持开场与分诊：知情说明、四要素澄清、风险三问、路由决定",
+      "version": "1.0.0",
+      "category": "mental-health",
+      "tags": [
+        "mental-health",
+        "triage",
+        "intake",
+        "risk-screening"
+      ]
+    }
+  ]
+}

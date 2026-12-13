@@ -1,0 +1,16 @@
+{
+  "name": "emotion-mapping",
+  "version": "1.0.0",
+  "description": "情绪梳理：把\"说不清的难受\"拆成情绪、强度、来源与需求",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "emotion",
+    "affect-labeling",
+    "journaling"
+  ]
+}

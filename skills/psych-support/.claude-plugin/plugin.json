@@ -1,0 +1,18 @@
+{
+  "name": "psych-support",
+  "version": "1.0.0",
+  "description": "心理支持单开关技能：内部路由到分诊、情绪、认知、压力、沟通、改变、危机七个模块",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "psychology",
+    "cbt",
+    "crisis",
+    "triage",
+    "zh-CN"
+  ]
+}

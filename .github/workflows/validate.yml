@@ -1,0 +1,30 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: 校验结构与内容
+        run: python scripts/validate.py --strict
+
+      - name: 校验 references 副本与单源一致
+        run: |
+          python scripts/sync_references.py
+          git diff --exit-code -- skills/*/references/
+
+      - name: 试打包
+        run: python scripts/build_packages.py

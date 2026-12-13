@@ -1,0 +1,16 @@
+{
+  "name": "behavior-change",
+  "version": "1.0.0",
+  "description": "行为激活与改变动机：处理矛盾心态、砍到极小第一步、预设滑坡预案",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "motivational-interviewing",
+    "behavioral-activation",
+    "habits"
+  ]
+}

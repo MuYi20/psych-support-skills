@@ -1,0 +1,16 @@
+{
+  "name": "cognitive-restructuring",
+  "version": "1.0.0",
+  "description": "认知重构（CBT 简化版）：识别自动思维与认知扭曲，检验证据并设计行为实验",
+  "author": {
+    "name": "psych-support-skills contributors"
+  },
+  "homepage": "https://github.com/MuYi20/psych-support-skills",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "mental-health",
+    "cbt",
+    "thought-record",
+    "rumination"
+  ]
+}
